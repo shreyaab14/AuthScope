@@ -182,8 +182,14 @@ The project will not aim to become a complete penetration-testing tool or a prod
 
 AuthScope aims to make checking API access permissions more understandable and manageable for developers and security analysts. By combining role-based permission checks with a basic machine-learning anomaly detection component, the system will help users identify possible security issues and decide what needs further investigation. The features and user stories defined in this document will be used as the starting point for the project's development.
 
-Project Team
+---
+
+## Project Team
+
 Member 1: Shreya Bhise
+
 Member 2: Venkata Abhiram Kamtamraju
+
 Member 3: Palle Srikanth
+
 Member 4: Akashdeep Singh
