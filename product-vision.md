@@ -1,4 +1,4 @@
-# AuthScope: AI-Assisted Role-Based Access Control Analysis and Vulnerability Detection
+# AuthScope: Role-Based Access Control Analysis and Vulnerability Detection
 
 ## Project Overview
 
